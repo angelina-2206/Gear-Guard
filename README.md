@@ -228,5 +228,5 @@ See [COST_CALCULATION.md](docs/COST_CALCULATION.md) for information about the do
 4. Submit a pull request
 
 =======
-# odoo_hack_GearGuard
+
 
